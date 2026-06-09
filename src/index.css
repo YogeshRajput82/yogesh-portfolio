@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-accent-neon: #00FF9C;
+  --color-accent-blue: #00D1FF;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #19191E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00D1FF;
+}
+
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+  background-color: #0A0A0C;
+  color: #FFFFFF;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Classes with Elegant Dark elements */
+.glass-panel {
+  background: rgba(25, 25, 30, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-glow {
+  background: rgba(25, 25, 30, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-glow:hover {
+  border-color: #00FF9C;
+  box-shadow: 0 0 25px -5px rgba(0, 255, 156, 0.2), 
+              0 0 15px -5px rgba(0, 209, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Glowing text gradients */
+.neon-text-blue {
+  color: #00D1FF;
+  text-shadow: 0 0 10px rgba(0, 209, 255, 0.4);
+}
+
+.neon-text-neon {
+  color: #00FF9C;
+  text-shadow: 0 0 10px rgba(0, 255, 156, 0.4);
+}
+
+.neon-border-glow {
+  box-shadow: 0 0 15px -3px rgba(0, 255, 156, 0.25);
+}
+
+/* Blinking cursor for Typing feature */
+.typing-cursor::after {
+  content: '|';
+  animation: blink 0.8s infinite;
+  color: #00FF9C;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Pulse animation for active hubs */
+.pulse-glow {
+  animation: pulse-glow-ani 2s infinite alternate;
+}
+
+@keyframes pulse-glow-ani {
+  0% {
+    box-shadow: 0 0 5px rgba(0, 209, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(0, 255, 156, 0.6);
+  }
+}
